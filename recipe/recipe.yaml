@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "6.5"
+  version: "6.5.1"
 
 package:
   name: django-modelcluster
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/d/django-modelcluster/django_modelcluster-${{ version }}.tar.gz
-  sha256: 459cbf0fb3bbc8c15ea9a2a062abc0d1ef935a38e04aa8ac3cb241c826bbc6dd
+  sha256: a33f28fab3dce2031ab2f4eb4ddb7cb82d8f5d1a620fa0547350170db80a7d35
 
 build:
   number: 0
@@ -32,8 +32,8 @@ tests:
         - modelcluster
       pip_check: true
       python_version:
-      - ${{ python_min }}.*
-      - "*"
+        - ${{ python_min }}.*
+        - "*"
 
 about:
   homepage: https://github.com/wagtail/django-modelcluster
